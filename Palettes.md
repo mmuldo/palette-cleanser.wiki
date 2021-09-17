@@ -2,7 +2,7 @@ A palette is a data structure comprised of a name and a list of RGB colors. An R
 
 Saved palettes are stored at `$XDG_CONFIG_HOME/palette-cleanser/palettes`, defaulting to `~/.config/palette-cleanser/palettes`. Specifically, a palette with name "X" will be stored at `~/.config/palette-cleanser/palettes/X.yml`.
 
-# Formal Definition of Structure
+# Formal Structural Definition
 ``` python
 @dataclass
 class Color:
