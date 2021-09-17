@@ -21,6 +21,9 @@ Manages palettes
 * `remove`
 * `show`
 
+### `create`
+fioj
+
 ## `templates`
 
 Manages templates
