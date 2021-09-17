@@ -129,7 +129,7 @@ And that's only scratching the surface of what Jinja2 can provide you! Palette C
 
 # CLI
 
-See [Templates](https://github.com/mmuldo/palette-cleanser/wiki/Templates) wiki page for more details.
+See [CLI](https://github.com/mmuldo/palette-cleanser/wiki/CLI) wiki page for more details.
 
 ## Create a Template Based on Current Configuration
 
