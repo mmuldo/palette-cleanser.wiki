@@ -1,6 +1,6 @@
 Palette Cleanser's CLI falls under the `pclean` executable:
 ``` sh
-$ pclean [{options}] {subcommand} [{arguments}] [etc...]
+$ pclean {subcommand} {subsubcommand} [{options}] [{arguments}] [etc...]
 ```
 
 All subcommands have help menus accessible with the `--help` flag.
