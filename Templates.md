@@ -131,19 +131,19 @@ And that's only scratching the surface of what Jinja2 can provide you! Palette C
 
 See [CLI](https://github.com/mmuldo/palette-cleanser/wiki/CLI) wiki page for more details.
 
-## Create a Template Based on Current Configuration
+## Create a template based on current configuration
 
 ``` sh
 $ pclean template create {path to file relative to $HOME}
 ```
 
-## Edit a Template or Create a Template from Scratch
+## Edit a template or create a template from scratch
 
 ``` sh
 $ pclean template edit {path to file relative to $HOME}
 ```
 
-## Remove a Template from your Palette Cleanser Configuration
+## Remove a template from your palette cleanser configuration
 
 ``` sh
 $ pclean template remove {path to file relative to $HOME}
