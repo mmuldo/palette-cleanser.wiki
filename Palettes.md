@@ -32,7 +32,7 @@ To save the palette, pass the `--name` option:
 $ pclean palette create "#000000" "#ffffff" "#cdf23a" --name "white-black-random"
 ```
 
-This will dump the palette to a YAML document and save it to `~/.config/palette-cleanser/palettes/white-black-random.yml`. Don't worry if you mess up one of the hexcodes, because you can manually edit the palette later (see the [Editing a Palette](https://github.com/mmuldo/palette-cleanser/wiki/Palettes#editing-a-template) section).
+This will dump the palette to a YAML document and save it to `~/.config/palette-cleanser/palettes/white-black-random.yml`. Don't worry if you mess up one of the hexcodes, because you can manually edit the palette later (see the [Editing a Palette](https://github.com/mmuldo/palette-cleanser/wiki/Palettes#editing-a-palette) section).
 
 ## From an Image
 
