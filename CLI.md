@@ -1,4 +1,9 @@
-Palette Cleanser's CLI falls under the `pclean` executable. All subcommands have help menus accessible with the `--help` flag.
+Palette Cleanser's CLI falls under the `pclean` executable:
+``` sh
+$ pclean [{options}] {subcommand} [{arguments}] [etc...]
+```
+
+All subcommands have help menus accessible with the `--help` flag.
 
 # `pclean`
 
