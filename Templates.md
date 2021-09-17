@@ -10,7 +10,7 @@ To automatically create a template based on one of your current configuration fi
 ``` sh
 $ pclean template create {path relative to $HOME}
 ```
-This will copy Palette Cleanser's default settings for the file (if they exist), then your current configuration file (if it exists), and finally Palette Cleanser's overwrite settings for the file (if they exist) to `~/.config/palette-cleanser/templates/{path relative to $HOME}.j2`. The purpose of the default settings is to ensure the configuration is valid (mostly for cases where you don't already have a current configuration file for the template you are trying to generate). If you do have a current configuration file, the settings in that file will overwrite the default settings. The overwrite settings, as their name suggests, will overwrite your current configuration settings, as their primary purpose is to provide the template functionality Palette Cleanser can use to set the color scheme of the application that the configuration is for.
+This will copy Palette Cleanser's default settings for the file (if they exist), then your current configuration file (if it exists), and finally Palette Cleanser's overwrite settings for the file (if they exist) to `~/.config/palette-cleanser/templates/{path relative to $HOME}.j2`. The purpose of the default settings is to ensure the configuration is valid (mostly for cases where you don't already have a current configuration file for the template you are trying to generate). If you do have a current configuration file, the settings in that file will overwrite the default settings. The overwrite settings, as their name suggests, will overwrite your current configuration settings, since their primary purpose is to provide the template functionality Palette Cleanser can use to set the color scheme of the application that the configuration is for.
 
 ### Supported Files
 * `.config/alacritty/alacritty.j2`
@@ -126,3 +126,24 @@ colors:
 {% endfor %}
 ```
 And that's only scratching the surface of what Jinja2 can provide you! Palette Cleanser is not only meant to ease the process of switching between color schemes in your dotfiles—it's meant to ease your dotfile writing and management in general.
+
+# CLI
+
+## Create a Template Based on Current Configuration
+
+``` sh
+$ pclean template create {path to file relative to $HOME}
+```
+
+## Edit a Template or Create a Template from Scratch
+
+``` sh
+$ pclean template edit {path to file relative to $HOME}
+```
+
+## Remove a Template from your Palette Cleanser Configuration
+
+``` sh
+$ pclean template remove {path to file relative to $HOME}
+```
+> NOTE: This will only delete the template at `~/.config/palette-cleanser/templates/{path to file relative to $HOME}.j2` and will NOT touch the file at `~/{path to file relative to $HOME}`
