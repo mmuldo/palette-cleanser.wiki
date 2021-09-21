@@ -50,18 +50,11 @@ Generates a palette
 **Options**
 * `--from-image {path}`: generates palette from image at specified path
 * `--name {palette name}`: saves palette to configuration with name `{palette name}`
-* `--quantize-number {integer}`: number of colors in image to select from
-    * see more details at [Palettes](https://github.com/mmuldo/palette-cleanser/wiki/Palettes#--quantize-number-integer) wiki page
+* `--backend {pywal backend}`: image-to-palette pywal backend to use
     * `--from-image` must be passed
-    * default is 64
-* `--algorithm {algorithm name}`: image-to-palette algorithm to use
-    * see more details at [Palettes](https://github.com/mmuldo/palette-cleanser/wiki/Palettes#--algorithm-algorithm-name) wiki page
-    * `--from-image` must be passed
-    * default is `from_ordered_colors_match`
-* `--algorithm-parameter {key}={value}`: kwargs for image-to-palette algorithm
-    * see more details at [Palettes](https://github.com/mmuldo/palette-cleanser/wiki/Palettes#--algorithm-parameter-keyvalue) wiki page
-    * `--algorithm` must be passed
-    * can be specified multiple times
+    * default is "wal"
+* `--light`: generates a light color palette
+* `--saturate-percent {key}={value}`: amount to saturate colors
 
 ### `ls`
 
@@ -163,18 +156,11 @@ Generates a theme
 * `--name {theme name}`: name of theme [required]
 * `--setting {key}={value}`: additional variables to make available to templates
     * can be specified more than once
-* `--quantize-number {integer}`: number of colors in image to select from
-    * see more details at [Palettes](https://github.com/mmuldo/palette-cleanser/wiki/Palettes#--quantize-number-integer) wiki page
+* `--backend {pywal backend}`: image-to-palette pywal backend to use
     * `--from-image` must be passed
-    * default is 64
-* `--algorithm {algorithm name}`: image-to-palette algorithm to use
-    * see more details at [Palettes](https://github.com/mmuldo/palette-cleanser/wiki/Palettes#--algorithm-algorithm-name) wiki page
-    * `--from-image` must be passed
-    * default is `from_ordered_colors_match`
-* `--algorithm-parameter {key}={value}`: kwargs for image-to-palette algorithm
-    * see more details at [Palettes](https://github.com/mmuldo/palette-cleanser/wiki/Palettes#--algorithm-parameter-keyvalue) wiki page
-    * `--algorithm` must be passed
-    * can be specified multiple times
+    * default is "wal"
+* `--light`: generates a light color palette
+* `--saturate-percent {key}={value}`: amount to saturate colors
 
 ### `ls`
 
