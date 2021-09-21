@@ -39,27 +39,32 @@ but note that these can be specified later by manually editing your theme (see t
 
 To create a theme from an image, use the `pclean theme generate --from-image` command:
 ``` sh
-$ pclean theme generate --from-image {path to image} --name theme-from-image
+$ pclean theme generate --from-image {path to image} --name theme-from-image [--setting {key0}={value0} --setting {key1}={value1}]
 ```
 This will dump the theme to a YAML document and save it to `~/.config/palette-cleanser/themes/theme-from-image.yml`.
 
 ### Other Options
 
-#### `--quantize-number {integer}`
+#### `--backend {pywal backend}`
 
-**Default:** 64
+**Default:** wal
 
-See [Palettes](https://github.com/mmuldo/palette-cleanser/wiki/Palettes#--quantize-number-integer) wiki page for more details.
+Palette Cleanser uses [pywal](https://github.com/dylanaraps/pywal) to generate palettes from images. Run
+``` sh
+$ wal --backend
+```
+to list available backends.
+> NOTE: Besides "wal," you will need to install a backend before you can use it.
 
-#### `--algorithm {algorithm name}`
+#### `--light`
 
-**Default:** `from_ordered_colors_match`
+Generate a light color palette.
 
-See [Palettes](https://github.com/mmuldo/palette-cleanser/wiki/Palettes#--algorithm-algorithm-name) wiki page for more details.
+#### `--saturate-percent`
 
-#### `--algorithm-parameter {key}={value}`
+**Default:** None
 
-See [Palettes](https://github.com/mmuldo/palette-cleanser/wiki/Palettes#--algorithm-parameter-keyvalue) wiki page for more details.
+Percentage saturation to apply to the colors (e.g. `5` means 5%).
 
 # Editing a Theme
 
