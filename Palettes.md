@@ -52,23 +52,26 @@ This will dump the palette to a YAML document and save it to `~/.config/palette-
 
 ### Other Options
 
-#### `--quantize-number {integer}`
+#### `--backend {pywal backend}`
 
-**Default:** 64
+**Default:** wal
 
-Each algorithm used by Palette Cleanser to generate a palette from an image works by first quantizing the image and then selecting colors from the result. [Image quantization](https://en.wikipedia.org/wiki/Quantization_(image_processing)) limits the number of colors used to display an image to a discrete value. Thus, this option specifies the number of colors from the image that will be selected from when generating the palette. The higher the quantize number, the more colors to choose from, but also the higher likelihood of selecting a color that is not very representative of the image; the lower the quantize number, the less colors to choose from, and thus the lower the vibrancy of the colors.
+Palette Cleanser uses [pywal](https://github.com/dylanaraps/pywal) to generate palettes from images. Run
+``` sh
+$ wal --backend
+```
+to list available backends.
+> NOTE: Besides "wal," you will need to install a backend before you can use it.
 
-#### `--algorithm {algorithm name}`
+#### `--light`
 
-**Default:** `from_ordered_colors_match`
+Generate a light color palette.
 
-Specifies to the image-to-palette algorithm that Palette Cleanser will use. These are quite convoluted to explain, so for more details see the `generate_algorithms` dictionary in https://github.com/mmuldo/palette-cleanser/blob/main/palettecleanser/palette.py.
+#### `--saturate-percent`
 
-> DISCLAIMER: The main reason I wrote my own algorithms for this task was to challenge myself. If it's too confusing, don't worry about using this option—the defaults should be find. In the future, I'll probably switch to using [pywal](https://github.com/dylanaraps/pywal) as the image-to-palette generation backend
+**Default:** None
 
-#### `--algorithm-parameter {key}={value}`
-
-Specifies the kwargs to pass to the image-to-palette algorithm, if they are necessary. See https://github.com/mmuldo/palette-cleanser/blob/main/palettecleanser/palette.py for more details. Also see the above disclaimer.
+Percentage saturation to apply to the colors (e.g. `5` means 5%).
 
 # Editing a Palette
 
