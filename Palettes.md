@@ -36,7 +36,7 @@ This will dump the palette to a YAML document and save it to `~/.config/palette-
 
 ## From an Image
 
-To create a palette from an image, use the `pclean palette generate --from-image` command:
+To create a palette of 8 colors from an image, use the `pclean palette generate --from-image` command:
 
 ``` sh
 $ pclean palette generate --from-image {path to image}
