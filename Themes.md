@@ -37,7 +37,7 @@ but note that these can be specified later by manually editing your theme (see t
 
 ## From an Image
 
-To create a theme from an image, use the `pclean theme generate --from-image` command:
+To create a theme with a normal, dark, and light palette (each with 8 colors) from an image, use the `pclean theme generate --from-image` command:
 ``` sh
 $ pclean theme generate --from-image {path to image} --name theme-from-image [--setting {key0}={value0} --setting {key1}={value1}]
 ```
